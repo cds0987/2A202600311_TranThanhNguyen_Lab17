@@ -1,0 +1,38 @@
+[
+  {
+    "id": 0,
+    "event_type": "preference_set",
+    "content": "Set preference: language = Python",
+    "tags": [
+      "preference"
+    ],
+    "timestamp": "2026-04-24T12:12:39.662043"
+  },
+  {
+    "id": 1,
+    "event_type": "preference_set",
+    "content": "Set preference: framework = Django",
+    "tags": [
+      "preference"
+    ],
+    "timestamp": "2026-04-24T12:12:39.662832"
+  },
+  {
+    "id": 2,
+    "event_type": "preference_set",
+    "content": "Set preference: database = PostgreSQL",
+    "tags": [
+      "preference"
+    ],
+    "timestamp": "2026-04-24T12:12:39.666464"
+  },
+  {
+    "id": 3,
+    "event_type": "preference_set",
+    "content": "Set preference: skill = JavaScript",
+    "tags": [
+      "preference"
+    ],
+    "timestamp": "2026-04-24T12:12:39.697693"
+  }
+]

@@ -1,0 +1,12 @@
+langgraph
+chromadb>=0.4.0
+redis[hiredis]>=5.0
+pydantic-settings>=2.0
+pydantic>=2.0
+structlog>=24.0
+python-dotenv==1.0.0
+langgraph
+langchain-openai
+langchain-core
+typing-extensions
+python-dotenv

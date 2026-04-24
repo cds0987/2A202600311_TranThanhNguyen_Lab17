@@ -1,0 +1,167 @@
+{
+  "timestamp": "2026-04-24T12:11:10.549989",
+  "environment": {
+    "api_key_present": true,
+    "python_version": "3.9+",
+    "model": "gpt-3.5-turbo"
+  },
+  "tests": {
+    "token_efficiency": {
+      "with_memory": {
+        "total_tokens": 1257,
+        "queries": [
+          {
+            "query": "Tell me about Python",
+            "tokens": 96
+          },
+          {
+            "query": "What's the difference between lists and tuples?",
+            "tokens": 247
+          },
+          {
+            "query": "How do I implement caching?",
+            "tokens": 287
+          },
+          {
+            "query": "Explain decorators in Python",
+            "tokens": 271
+          },
+          {
+            "query": "What are context managers?",
+            "tokens": 356
+          }
+        ]
+      },
+      "without_memory": {
+        "total_tokens": 1514,
+        "queries": [
+          {
+            "query": "Tell me about Python",
+            "tokens": 236
+          },
+          {
+            "query": "What's the difference between lists and tuples?",
+            "tokens": 255
+          },
+          {
+            "query": "How do I implement caching?",
+            "tokens": 310
+          },
+          {
+            "query": "Explain decorators in Python",
+            "tokens": 319
+          },
+          {
+            "query": "What are context managers?",
+            "tokens": 394
+          }
+        ]
+      },
+      "efficiency_ratio": 0.8302509907529723
+    },
+    "memory_footprint": {
+      "memory_progression": [
+        {
+          "short_term_messages": 6,
+          "long_term_preferences": 0,
+          "episodic_episodes": 0,
+          "semantic_facts": 0,
+          "conversation_turns": 3,
+          "conversation_index": 0
+        },
+        {
+          "short_term_messages": 12,
+          "long_term_preferences": 0,
+          "episodic_episodes": 0,
+          "semantic_facts": 0,
+          "conversation_turns": 6,
+          "conversation_index": 1
+        },
+        {
+          "short_term_messages": 18,
+          "long_term_preferences": 0,
+          "episodic_episodes": 0,
+          "semantic_facts": 0,
+          "conversation_turns": 9,
+          "conversation_index": 2
+        }
+      ],
+      "final_stats": {
+        "short_term_messages": 18,
+        "long_term_preferences": 0,
+        "episodic_episodes": 0,
+        "semantic_facts": 0,
+        "conversation_turns": 9,
+        "conversation_index": 2
+      }
+    },
+    "response_consistency": {
+      "with_memory": [
+        {
+          "query": "I prefer Python for ML",
+          "response": "That's great to hear! Python is indeed a popular and powerful programming language for machine learn",
+          "memory_used": true
+        },
+        {
+          "query": "Can you recommend a framework?",
+          "response": "Certainly! When it comes to machine learning frameworks in Python, some popular choices are:\n\n1. Ten",
+          "memory_used": true
+        },
+        {
+          "query": "Remember my Python preference?",
+          "response": "Yes, I've noted your preference for Python for machine learning in our conversation history. If you ",
+          "memory_used": true
+        }
+      ],
+      "without_memory": [
+        {
+          "query": "I prefer Python for ML",
+          "response": "That's great to know! Python is a popular choice for machine learning due to its user-friendly synta",
+          "memory_used": false
+        },
+        {
+          "query": "Can you recommend a framework?",
+          "response": "Certainly! For machine learning in Python, some popular frameworks you can consider are:\n\n1. **Sciki",
+          "memory_used": false
+        },
+        {
+          "query": "Remember my Python preference?",
+          "response": "Yes, I remember that you prefer Python for machine learning. If you have any specific questions or n",
+          "memory_used": false
+        }
+      ]
+    },
+    "context_window": {
+      "conversation_length": 40,
+      "memory_stats": {
+        "short_term_messages": 40,
+        "long_term_preferences": 0,
+        "episodic_episodes": 0,
+        "semantic_facts": 0,
+        "conversation_turns": 20
+      },
+      "short_term_buffer_size": 40
+    },
+    "memory_retrieval": {
+      "stored_preferences": 3,
+      "retrieved_preferences": 3,
+      "accuracy": 1.0,
+      "details": {
+        "language": "Python",
+        "framework": "Django",
+        "database": "PostgreSQL"
+      }
+    },
+    "multi_session": {
+      "session_1_stats": {
+        "short_term_messages": 2,
+        "long_term_preferences": 1,
+        "episodic_episodes": 4,
+        "semantic_facts": 0,
+        "conversation_turns": 1
+      },
+      "session_2_preferences": {},
+      "memory_transferred": false
+    }
+  }
+}

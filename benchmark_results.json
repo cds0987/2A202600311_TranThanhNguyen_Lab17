@@ -1,0 +1,916 @@
+{
+  "with_memory": [
+    {
+      "scenario_name": "Preference Learning - Session 1",
+      "scenario_index": 0,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I like Python but prefer not to use Java",
+          "response_length": 40,
+          "response_time_ms": 2252.0456314086914,
+          "relevance_score": 0.6666666666666666,
+          "context_utilization": 0.6,
+          "memory_stats": {
+            "short_term_messages": 2,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 1
+          }
+        },
+        {
+          "turn": 1,
+          "query": "Can you suggest a project for me?",
+          "response_length": 77,
+          "response_time_ms": 1778.088092803955,
+          "relevance_score": 0.8571428571428571,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 4,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 2
+          }
+        },
+        {
+          "turn": 2,
+          "query": "What about web development?",
+          "response_length": 117,
+          "response_time_ms": 2108.593702316284,
+          "relevance_score": 0.25,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 6,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 3
+          }
+        }
+      ],
+      "total_time_ms": 6139.033555984497,
+      "avg_relevance": 0.5912698412698413
+    },
+    {
+      "scenario_name": "Preference Learning - Session 2",
+      "scenario_index": 1,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "Remember I prefer Python?",
+          "response_length": 34,
+          "response_time_ms": 1338.5531902313232,
+          "relevance_score": 0.75,
+          "context_utilization": 0.6,
+          "memory_stats": {
+            "short_term_messages": 8,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 4
+          }
+        },
+        {
+          "turn": 1,
+          "query": "Can you suggest something?",
+          "response_length": 161,
+          "response_time_ms": 2939.336061477661,
+          "relevance_score": 0.75,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 10,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 5
+          }
+        },
+        {
+          "turn": 2,
+          "query": "What about frameworks?",
+          "response_length": 232,
+          "response_time_ms": 3352.076530456543,
+          "relevance_score": 0.0,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 12,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 6
+          }
+        }
+      ],
+      "total_time_ms": 7630.43999671936,
+      "avg_relevance": 0.5
+    },
+    {
+      "scenario_name": "Experience Recall - Debugging",
+      "scenario_index": 2,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I'm confused with async/await",
+          "response_length": 251,
+          "response_time_ms": 2470.8070755004883,
+          "relevance_score": 0.5,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 14,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 7
+          }
+        },
+        {
+          "turn": 1,
+          "query": "Can you explain it better?",
+          "response_length": 282,
+          "response_time_ms": 3747.230052947998,
+          "relevance_score": 0.6,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 16,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 8
+          }
+        },
+        {
+          "turn": 2,
+          "query": "How do I use it?",
+          "response_length": 275,
+          "response_time_ms": 4541.6905879974365,
+          "relevance_score": 0.4,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 18,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 9
+          }
+        }
+      ],
+      "total_time_ms": 10760.168313980103,
+      "avg_relevance": 0.5
+    },
+    {
+      "scenario_name": "Technical Knowledge",
+      "scenario_index": 3,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "What is REST API?",
+          "response_length": 370,
+          "response_time_ms": 5291.158437728882,
+          "relevance_score": 0.5,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 20,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 10
+          }
+        },
+        {
+          "turn": 1,
+          "query": "How is it different from GraphQL?",
+          "response_length": 391,
+          "response_time_ms": 5827.0604610443115,
+          "relevance_score": 0.3333333333333333,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 22,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 11
+          }
+        },
+        {
+          "turn": 2,
+          "query": "When should I use each?",
+          "response_length": 383,
+          "response_time_ms": 5182.291746139526,
+          "relevance_score": 0.4,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 24,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 12
+          }
+        }
+      ],
+      "total_time_ms": 16301.738739013672,
+      "avg_relevance": 0.41111111111111115
+    },
+    {
+      "scenario_name": "Multi-turn Context",
+      "scenario_index": 4,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I want to learn machine learning",
+          "response_length": 408,
+          "response_time_ms": 4315.85431098938,
+          "relevance_score": 0.6666666666666666,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 26,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 13
+          }
+        },
+        {
+          "turn": 1,
+          "query": "What libraries should I use?",
+          "response_length": 463,
+          "response_time_ms": 6817.514657974243,
+          "relevance_score": 0.2,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 28,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 14
+          }
+        },
+        {
+          "turn": 2,
+          "query": "How do I start?",
+          "response_length": 388,
+          "response_time_ms": 6728.972911834717,
+          "relevance_score": 0.0,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 30,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 15
+          }
+        }
+      ],
+      "total_time_ms": 17864.64524269104,
+      "avg_relevance": 0.2888888888888889
+    },
+    {
+      "scenario_name": "Preference Application",
+      "scenario_index": 5,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I told you I like Python, right?",
+          "response_length": 67,
+          "response_time_ms": 1424.593448638916,
+          "relevance_score": 0.3333333333333333,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 32,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 16
+          }
+        },
+        {
+          "turn": 1,
+          "query": "Recommend a framework",
+          "response_length": 146,
+          "response_time_ms": 2709.6219062805176,
+          "relevance_score": 1.0,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 34,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 17
+          }
+        },
+        {
+          "turn": 2,
+          "query": "What about testing?",
+          "response_length": 459,
+          "response_time_ms": 7800.120830535889,
+          "relevance_score": 0.0,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 36,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 18
+          }
+        }
+      ],
+      "total_time_ms": 11935.106992721558,
+      "avg_relevance": 0.4444444444444444
+    },
+    {
+      "scenario_name": "Experience Continuity",
+      "scenario_index": 6,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "Remember when I was confused?",
+          "response_length": 45,
+          "response_time_ms": 1618.9820766448975,
+          "relevance_score": 0.6,
+          "context_utilization": 0.6,
+          "memory_stats": {
+            "short_term_messages": 38,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 19
+          }
+        },
+        {
+          "turn": 1,
+          "query": "Can you help again?",
+          "response_length": 53,
+          "response_time_ms": 1237.7204895019531,
+          "relevance_score": 0.5,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 40,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 20
+          }
+        },
+        {
+          "turn": 2,
+          "query": "Show me a real example",
+          "response_length": 246,
+          "response_time_ms": 3330.52921295166,
+          "relevance_score": 0.6,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 42,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 21
+          }
+        }
+      ],
+      "total_time_ms": 6187.639236450195,
+      "avg_relevance": 0.5666666666666667
+    },
+    {
+      "scenario_name": "Complex Query",
+      "scenario_index": 7,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I want to build a web app",
+          "response_length": 273,
+          "response_time_ms": 4700.124740600586,
+          "relevance_score": 0.7142857142857143,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 44,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 22
+          }
+        },
+        {
+          "turn": 1,
+          "query": "What tech stack fits my style?",
+          "response_length": 383,
+          "response_time_ms": 4524.198532104492,
+          "relevance_score": 0.3333333333333333,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 46,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 23
+          }
+        },
+        {
+          "turn": 2,
+          "query": "What about databases?",
+          "response_length": 367,
+          "response_time_ms": 6961.588144302368,
+          "relevance_score": 0.0,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 48,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 24
+          }
+        }
+      ],
+      "total_time_ms": 16187.103509902954,
+      "avg_relevance": 0.34920634920634924
+    },
+    {
+      "scenario_name": "Recall After Unrelated Turns",
+      "scenario_index": 8,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "Let's talk about something else",
+          "response_length": 76,
+          "response_time_ms": 1953.9403915405273,
+          "relevance_score": 0.0,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 50,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 25
+          }
+        },
+        {
+          "turn": 1,
+          "query": "Now back to Python",
+          "response_length": 53,
+          "response_time_ms": 2410.4762077331543,
+          "relevance_score": 0.75,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 52,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 26
+          }
+        },
+        {
+          "turn": 2,
+          "query": "Remember my preferences?",
+          "response_length": 54,
+          "response_time_ms": 1715.2533531188965,
+          "relevance_score": 0.3333333333333333,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 54,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 27
+          }
+        }
+      ],
+      "total_time_ms": 6079.888343811035,
+      "avg_relevance": 0.3611111111111111
+    },
+    {
+      "scenario_name": "Full Memory Utilization",
+      "scenario_index": 9,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I prefer Python for ML",
+          "response_length": 77,
+          "response_time_ms": 2599.3099212646484,
+          "relevance_score": 0.8,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 56,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 28
+          }
+        },
+        {
+          "turn": 1,
+          "query": "Last time we discussed async",
+          "response_length": 104,
+          "response_time_ms": 2380.0032138824463,
+          "relevance_score": 0.6,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 58,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 29
+          }
+        },
+        {
+          "turn": 2,
+          "query": "Can you combine both?",
+          "response_length": 217,
+          "response_time_ms": 4656.004190444946,
+          "relevance_score": 0.75,
+          "context_utilization": 0.9,
+          "memory_stats": {
+            "short_term_messages": 60,
+            "long_term_preferences": 0,
+            "episodic_episodes": 0,
+            "semantic_facts": 0,
+            "conversation_turns": 30
+          }
+        }
+      ],
+      "total_time_ms": 9635.762929916382,
+      "avg_relevance": 0.7166666666666667
+    }
+  ],
+  "without_memory": [
+    {
+      "scenario_name": "Preference Learning - Session 1",
+      "scenario_index": 0,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I like Python but prefer not to use Java",
+          "response_length": 21,
+          "response_time_ms": 711.1825942993164,
+          "relevance_score": 0.1111111111111111,
+          "context_utilization": 0.6,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "Can you suggest a project for me?",
+          "response_length": 56,
+          "response_time_ms": 1158.30659866333,
+          "relevance_score": 0.5714285714285714,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "What about web development?",
+          "response_length": 80,
+          "response_time_ms": 1372.9054927825928,
+          "relevance_score": 0.25,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 3242.4914836883545,
+      "avg_relevance": 0.31084656084656087
+    },
+    {
+      "scenario_name": "Preference Learning - Session 2",
+      "scenario_index": 1,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "Remember I prefer Python?",
+          "response_length": 37,
+          "response_time_ms": 1570.4143047332764,
+          "relevance_score": 0.75,
+          "context_utilization": 0.6,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "Can you suggest something?",
+          "response_length": 82,
+          "response_time_ms": 1935.5483055114746,
+          "relevance_score": 0.25,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "What about frameworks?",
+          "response_length": 162,
+          "response_time_ms": 2247.25604057312,
+          "relevance_score": 0.0,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 5753.372430801392,
+      "avg_relevance": 0.3333333333333333
+    },
+    {
+      "scenario_name": "Experience Recall - Debugging",
+      "scenario_index": 2,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I'm confused with async/await",
+          "response_length": 214,
+          "response_time_ms": 3121.3767528533936,
+          "relevance_score": 0.5,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "Can you explain it better?",
+          "response_length": 290,
+          "response_time_ms": 4384.211301803589,
+          "relevance_score": 0.6,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "How do I use it?",
+          "response_length": 260,
+          "response_time_ms": 2796.6926097869873,
+          "relevance_score": 0.4,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 10303.141832351685,
+      "avg_relevance": 0.5
+    },
+    {
+      "scenario_name": "Technical Knowledge",
+      "scenario_index": 3,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "What is REST API?",
+          "response_length": 337,
+          "response_time_ms": 4105.7448387146,
+          "relevance_score": 0.5,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "How is it different from GraphQL?",
+          "response_length": 429,
+          "response_time_ms": 5214.036703109741,
+          "relevance_score": 0.5,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "When should I use each?",
+          "response_length": 418,
+          "response_time_ms": 3335.5143070220947,
+          "relevance_score": 0.4,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 12656.272172927856,
+      "avg_relevance": 0.4666666666666666
+    },
+    {
+      "scenario_name": "Multi-turn Context",
+      "scenario_index": 4,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I want to learn machine learning",
+          "response_length": 394,
+          "response_time_ms": 3896.003246307373,
+          "relevance_score": 0.6666666666666666,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "What libraries should I use?",
+          "response_length": 406,
+          "response_time_ms": 4383.127927780151,
+          "relevance_score": 0.2,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "How do I start?",
+          "response_length": 450,
+          "response_time_ms": 5895.577192306519,
+          "relevance_score": 0.25,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 14175.80509185791,
+      "avg_relevance": 0.37222222222222223
+    },
+    {
+      "scenario_name": "Preference Application",
+      "scenario_index": 5,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I told you I like Python, right?",
+          "response_length": 277,
+          "response_time_ms": 4078.7079334259033,
+          "relevance_score": 0.5,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "Recommend a framework",
+          "response_length": 320,
+          "response_time_ms": 4619.125127792358,
+          "relevance_score": 1.0,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "What about testing?",
+          "response_length": 389,
+          "response_time_ms": 4989.268779754639,
+          "relevance_score": 0.0,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 13687.469959259033,
+      "avg_relevance": 0.5
+    },
+    {
+      "scenario_name": "Experience Continuity",
+      "scenario_index": 6,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "Remember when I was confused?",
+          "response_length": 75,
+          "response_time_ms": 1617.3808574676514,
+          "relevance_score": 0.4,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "Can you help again?",
+          "response_length": 72,
+          "response_time_ms": 1298.5906600952148,
+          "relevance_score": 0.25,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "Show me a real example",
+          "response_length": 287,
+          "response_time_ms": 5473.0095863342285,
+          "relevance_score": 0.8,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 8389.162302017212,
+      "avg_relevance": 0.4833333333333334
+    },
+    {
+      "scenario_name": "Complex Query",
+      "scenario_index": 7,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I want to build a web app",
+          "response_length": 363,
+          "response_time_ms": 4458.466529846191,
+          "relevance_score": 0.8571428571428571,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "What tech stack fits my style?",
+          "response_length": 340,
+          "response_time_ms": 5036.035060882568,
+          "relevance_score": 0.5,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "What about databases?",
+          "response_length": 378,
+          "response_time_ms": 5217.751979827881,
+          "relevance_score": 0.3333333333333333,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 14713.068008422852,
+      "avg_relevance": 0.5634920634920635
+    },
+    {
+      "scenario_name": "Recall After Unrelated Turns",
+      "scenario_index": 8,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "Let's talk about something else",
+          "response_length": 44,
+          "response_time_ms": 1004.3342113494873,
+          "relevance_score": 0.4,
+          "context_utilization": 0.6,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "Now back to Python",
+          "response_length": 336,
+          "response_time_ms": 4280.678033828735,
+          "relevance_score": 0.75,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "Remember my preferences?",
+          "response_length": 69,
+          "response_time_ms": 1347.2561836242676,
+          "relevance_score": 0.3333333333333333,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 6632.533073425293,
+      "avg_relevance": 0.49444444444444446
+    },
+    {
+      "scenario_name": "Full Memory Utilization",
+      "scenario_index": 9,
+      "turns": [
+        {
+          "turn": 0,
+          "query": "I prefer Python for ML",
+          "response_length": 317,
+          "response_time_ms": 4450.980424880981,
+          "relevance_score": 0.8,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 1,
+          "query": "Last time we discussed async",
+          "response_length": 313,
+          "response_time_ms": 3933.1605434417725,
+          "relevance_score": 0.2,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        },
+        {
+          "turn": 2,
+          "query": "Can you combine both?",
+          "response_length": 301,
+          "response_time_ms": 3533.5288047790527,
+          "relevance_score": 0.75,
+          "context_utilization": 0.9,
+          "memory_stats": null
+        }
+      ],
+      "total_time_ms": 11918.357610702515,
+      "avg_relevance": 0.5833333333333334
+    }
+  ],
+  "metadata": {
+    "timestamp": "2026-04-24T12:07:22.522475",
+    "test_count": 10,
+    "conversation_turns": 5
+  },
+  "metrics": {
+    "with_memory": {
+      "scenario_count": 10,
+      "total_turns": 30,
+      "avg_relevance": 0.47293650793650793,
+      "avg_response_time_ms": 3623.7913370132446,
+      "avg_context_utilization": 0.87,
+      "total_test_time_ms": 108721.5268611908,
+      "memory_hit_rate": 1.0
+    },
+    "without_memory": {
+      "scenario_count": 10,
+      "total_turns": 30,
+      "avg_relevance": 0.46076719576719577,
+      "avg_response_time_ms": 3382.205764452616,
+      "avg_context_utilization": 0.87,
+      "total_test_time_ms": 101471.6739654541,
+      "memory_hit_rate": 0.0
+    }
+  },
+  "improvements": {
+    "relevance_improvement_percent": 2.6410977780329548,
+    "response_time_improvement_percent": -7.142840778633914,
+    "context_utilization_improvement_percent": 0.0
+  }
+}
